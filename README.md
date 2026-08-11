@@ -18,7 +18,7 @@ BuildFellowship project applying Markowitz portfolio theory to a 10-stock univer
 | 06 | `code/06_week7_active_portfolio.py` | Active portfolio / tracking error |
 | 07 | `code/07_week8_pca_factors.py` | PCA factor covariance models |
 | 08 | `code/08_generate_pdf_report.py` | PDF report generator |
-| 09 | `code/09_project_analysis.R` | R portfolio analysis script |
+| 09 | `code/09_project_analysis.py` | Full project analysis (sectors, VaR/ES, frontier, diversification) |
 
 Drafts live in `drafts/`. Outputs are in `results/`. Slides are in `slides/`. Write-up is in `writeup/`.
 
